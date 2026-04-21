@@ -1,0 +1,23 @@
+.head {
+  background-color: #333;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.head__nav {
+  display: flex;
+  gap: 30px;
+}
+
+.head__link {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.head__link:hover {
+  color: #ddd;
+  text-decoration: underline;
+}

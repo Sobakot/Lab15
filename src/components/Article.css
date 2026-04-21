@@ -1,0 +1,13 @@
+.article {
+  padding: 20px;
+}
+
+.article h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.article p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
